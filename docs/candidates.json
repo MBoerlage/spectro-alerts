@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "pipeline_version": "0.1.0",
- "generated_utc": "2026-12-01 09:29",
+ "generated_utc": "2026-12-02 16:19",
  "site": {
   "name": "Tomball, TX",
   "lat": 30.0972,
@@ -29,34 +29,34 @@
   "seven_timer": {
    "points": [
     {
-     "time_utc": "2026-12-02 00:00",
-     "cloud_max_pct": 56,
-     "seeing": 8,
-     "transparency": 3,
-     "prec_type": "none",
-     "clear": false
-    },
-    {
-     "time_utc": "2026-12-02 03:00",
+     "time_utc": "2026-12-03 00:00",
      "cloud_max_pct": 100,
-     "seeing": 8,
+     "seeing": 7,
      "transparency": 4,
      "prec_type": "none",
      "clear": false
     },
     {
-     "time_utc": "2026-12-02 06:00",
-     "cloud_max_pct": 100,
-     "seeing": 8,
-     "transparency": 5,
+     "time_utc": "2026-12-03 03:00",
+     "cloud_max_pct": 69,
+     "seeing": 7,
+     "transparency": 8,
+     "prec_type": "none",
+     "clear": false
+    },
+    {
+     "time_utc": "2026-12-03 06:00",
+     "cloud_max_pct": 94,
+     "seeing": 6,
+     "transparency": 8,
      "prec_type": "none",
      "clear": false
     }
    ],
    "mostly_clear": false,
-   "seeing_best": 8,
-   "seeing_arcsec": ">2.5",
-   "transparency_best": 3
+   "seeing_best": 6,
+   "seeing_arcsec": "1.5-2",
+   "transparency_best": 4
   },
   "errors": {
    "Open-Meteo": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
@@ -74,7 +74,7 @@
   }
  },
  "night": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "sunset": "17:25",
   "sunrise": "07:05",
   "dark_start": "18:20",
@@ -92,14 +92,14 @@
    "source": "ASAS-SN",
    "ok": true,
    "error": "",
-   "fetched": 9605,
+   "fetched": 9612,
    "candidates": 0
   },
   {
    "source": "Rochester",
    "ok": true,
    "error": "",
-   "fetched": 8349,
+   "fetched": 8504,
    "candidates": 1
   },
   {
@@ -114,7 +114,7 @@
    "ok": true,
    "error": "",
    "fetched": 10,
-   "candidates": 1
+   "candidates": 2
   }
  ],
  "targets": [],
@@ -123,7 +123,8 @@
    "id": "TCP J00191270+2207325",
    "name": "TCP J00191270+2207325",
    "names": [
-    "TCP J00191270+2207325"
+    "TCP J00191270+2207325",
+    "TCP J03500058+7247467"
    ],
    "obj_type": "transient",
    "ra": 4.802917,
@@ -136,16 +137,16 @@
    "mag_source": "CBAT TOCP",
    "disc_date": "2026-11-30T11:09:44.640000+00:00",
    "first_source": "CBAT TOCP",
-   "is_new": true,
+   "is_new": false,
    "first_seen_by_pipeline": "2026-12-01T09:29+00:00",
    "visibility": {
     "hours": 6.83,
     "start": "18:20",
     "end": "01:10",
     "max_alt": 82.2,
-    "max_alt_time": "20:00",
-    "moon_sep": 58.1,
-    "moon_illum": 0.4
+    "max_alt_time": "19:55",
+    "moon_sep": 59.1,
+    "moon_illum": 0.3
    },
    "moon_warning": false,
    "reports": [
@@ -163,13 +164,35 @@
      "extra": {
       "band_letter": "U",
       "columns": "And       9 0",
-      "followup_summary": " RSS Feeds Search IAUCs/CBETs Discoveries Astronomical Headlines TOCP Press Information Sheets What to Report How to Report Lists Supernovae List Nova List Comet magnitudes Comets Edgar Wilson Award Minor-Planet Satellites Links CBAT IAU Commission 6 Cometary Science Center Minor Planet Center Origins/Harvard EPS/Harvard CBAT \"Transient Object Followup Reports\" TCP J00191270+2207325 TCP J00191270+2207325 2026 11 30.4651* 00 19 12.70 +22 07 32.5 11.5 U And 9 0 2026 11 30.4651 Discovered by Tadashi Kojima, Tsumagoi,Gunma-ken, Japan, on three frames(8_s exp) under limiting mag.= 14.5 taken by Canon EOS 6D digital camera + 200mm f/2.8 lens. Nothing is visible at this location taken on 2026 Nov 29.449UT under limiting mag.=14.3 with same instrument. Probably an outburst SDSSJ001912.58+220733.0.",
-      "spectroscopically_confirmed": false
+      "followup_summary": "r-Planet Satellites Links CBAT IAU Commission 6 Cometary Science Center Minor Planet Center Origins/Harvard EPS/Harvard CBAT \"Transient Object Followup Reports\" TCP J00191270+2207325 TCP J00191270+2207325 2026 11 30.4651* 00 19 12.70 +22 07 32.5 11.5 U And 9 0 2026 11 30.4651 Discovered by Tadashi Kojima, Tsumagoi,Gunma-ken, Japan, on three frames(8_s exp) under limiting mag.= 14.5 taken by Canon EOS 6D digital camera + 200mm f/2.8 lens. Nothing is visible at this location taken on 2026 Nov 29.449UT under limiting mag.=14.3 with same instrument. Probably an outburst SDSSJ001912.58+220733.0. 2026 12 01.3972 Follow-up photometry results were mag B=12.12, V=11.97, I=11.82. position end figures 12s.53, 32\".6 using 0.30-m f/4.0 reflector + CMOS. observed by K. Yoshimoto, Yamaguchi, Japan (P87).",
+      "spectroscopically_confirmed": false,
+      "atel_links": [
+       "https://www.astronomerstelegram.org/?read=18174"
+      ]
+     }
+    },
+    {
+     "name": "ATel 18174: Spectroscopic and photometric confirmation of TCP J00191270+2207325 ",
+     "ra": 4.8029166666666665,
+     "dec": 22.125694444444445,
+     "source": "ATel",
+     "url": "https://www.astronomerstelegram.org/?read=18174",
+     "mag": null,
+     "band": "",
+     "mag_kind": "",
+     "disc_date": "2026-12-01T17:59:55+00:00",
+     "obj_type": "ATel report",
+     "extra": {
+      "names": [
+       "TCP J00191270+2207325",
+       "TCP J03500058+7247467"
+      ],
+      "title": "ATel 18174: Spectroscopic and photometric confirmation of TCP J00191270+2207325 = SDSS J001912.58+220733.0 and TCP J03500058+7247467 = WISEA J035000.52+724746.6 as hydrogen-rich WZ Sge-type dwarf novae"
      }
     }
    ],
    "spectroscopically_confirmed": false,
-   "has_atel": false,
+   "has_atel": true,
    "confirmed_nova": false,
    "aras_url": ""
   }
@@ -194,6 +217,41 @@
   }
  ],
  "atel_recent": [
+  {
+   "title": "ATel 18175: NuSTAR detection of pulsations from the ultraluminous X-ray pulsar M82 X-2 on 2026 November 24-25",
+   "url": "https://www.astronomerstelegram.org/?read=18175",
+   "published": "2026-12-02T15:59:26+00:00",
+   "names": [],
+   "of_interest": false,
+   "summary": "We report on a NuSTAR observation of the galaxy M82 (ObsID 31302001002), carried out between 2026-11-24T22:11 and 2026-11-25T11:26 UTC (47.7 ks elapsed, about 30.6 ks of livetime per module), as part of the Chandra-NuSTAR-EVN program 28400064 by Brightman et al. ..."
+  },
+  {
+   "title": "ATel 18174: Spectroscopic and photometric confirmation of TCP J00191270+2207325 = SDSS J001912.58+220733.0 and TCP J03500058+7247467 = WISEA J035000.52+724746.6 as hydrogen-rich WZ Sge-type dwarf novae",
+   "url": "https://www.astronomerstelegram.org/?read=18174",
+   "published": "2026-12-01T17:59:55+00:00",
+   "names": [
+    "TCP J00191270+2207325",
+    "TCP J03500058+7247467"
+   ],
+   "of_interest": true,
+   "summary": "We report on optical spectral features seen in the transient TCP J00191270+2207325 on 2026-11-30.629 UT and TCP J03500058+7247467 on 2026-12-1.656 UT obtained by using a fiber-fed integral field spectrograph (KOOLS-IFU; Matsubayashi et al. ..."
+  },
+  {
+   "title": "ATel 18173: Radio Monitoring of MAXI J1750-327 at 2.25 and 8.42 GHz",
+   "url": "https://www.astronomerstelegram.org/?read=18173",
+   "published": "2026-12-01T12:17:27+00:00",
+   "names": [],
+   "of_interest": false,
+   "summary": "MAXI J1750-327 (EP260812c) is a Galactic X-ray transient detected by Einstein Probe and MAXI in August 2026 (ATels #17963 and #17964). The spectral and timing properties revealed by follow-up X-ray observations suggest that the source is a black hole X-ray binary candidate (ATels #17969, #17974, #17983, #17993, #18004, and #18026). ..."
+  },
+  {
+   "title": "ATel 18172: MAXI/GSC detection of an X-ray flare from HD 224228 on 2026-11-27 UT",
+   "url": "https://www.astronomerstelegram.org/?read=18172",
+   "published": "2026-12-01T10:21:30+00:00",
+   "names": [],
+   "of_interest": true,
+   "summary": "At 05:35 on 2026-11-27 UT, the MAXI/GSC nova alert system triggered on a source at a position consistent with that of the K2V BY Dra star HD 224228. The X-ray flux increased around 05:39 on 2026-11-27 UT and had already decreased by the next scan transit at 07:12 UT. ..."
+  },
   {
    "title": "ATel 18171: AT 2026aikp = NEXT26V001 = PNV J00422048+4120278 is Likely Not a Nova in M31",
    "url": "https://www.astronomerstelegram.org/?read=18171",
@@ -220,22 +278,6 @@
    "names": [],
    "of_interest": true,
    "summary": "The comet 10P/Tempel is a well-known short-periodical Jupiter-family comet with an orbital period of 5.36 years that passed through its perihelion on August 2, 2026 (JPL Horizons Ephemeris). ..."
-  },
-  {
-   "title": "ATel 18168: Three outbursts of Comet 10P (Tempel)",
-   "url": "https://www.astronomerstelegram.org/?read=18168",
-   "published": "2026-11-24T20:25:11+00:00",
-   "names": [],
-   "of_interest": true,
-   "summary": "Comet 10P/Tempel 2, a short-period comet discovered by W. Tempel on 4 July 1873 at Brera observatory in Milan, reached perihelion on 2 August 2026, at a heliocentric distance of 1.42 AU (ATel #17942). ..."
-  },
-  {
-   "title": "ATel 18167: Fermi-LAT detection of enhanced gamma-ray activity from the flat-spectrum radio quasar PKS 2232-488",
-   "url": "https://www.astronomerstelegram.org/?read=18167",
-   "published": "2026-11-24T20:09:19+00:00",
-   "names": [],
-   "of_interest": false,
-   "summary": "The Large Area Telescope (LAT), one of the two instruments on the Fermi Gamma-ray Space Telescope, has observed enhanced gamma-ray activity from a source positionally consistent with the flat-spectrum radio quasar PKS 2232-488, also known as 4FGL J2235.3-4836 (Abdollahi et al. ..."
   }
  ],
  "sky_chart": null
