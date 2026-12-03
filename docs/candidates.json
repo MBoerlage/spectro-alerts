@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "pipeline_version": "0.1.0",
- "generated_utc": "2026-12-02 16:19",
+ "generated_utc": "2026-12-03 20:39",
  "site": {
   "name": "Tomball, TX",
   "lat": 30.0972,
@@ -29,34 +29,34 @@
   "seven_timer": {
    "points": [
     {
-     "time_utc": "2026-12-03 00:00",
-     "cloud_max_pct": 100,
-     "seeing": 7,
-     "transparency": 4,
-     "prec_type": "none",
-     "clear": false
-    },
-    {
-     "time_utc": "2026-12-03 03:00",
+     "time_utc": "2026-12-04 00:00",
      "cloud_max_pct": 69,
      "seeing": 7,
-     "transparency": 8,
-     "prec_type": "none",
+     "transparency": 6,
+     "prec_type": "rain",
      "clear": false
     },
     {
-     "time_utc": "2026-12-03 06:00",
-     "cloud_max_pct": 94,
-     "seeing": 6,
+     "time_utc": "2026-12-04 03:00",
+     "cloud_max_pct": 6,
+     "seeing": 8,
+     "transparency": 7,
+     "prec_type": "rain",
+     "clear": false
+    },
+    {
+     "time_utc": "2026-12-04 06:00",
+     "cloud_max_pct": 19,
+     "seeing": 7,
      "transparency": 8,
-     "prec_type": "none",
+     "prec_type": "rain",
      "clear": false
     }
    ],
    "mostly_clear": false,
-   "seeing_best": 6,
-   "seeing_arcsec": "1.5-2",
-   "transparency_best": 4
+   "seeing_best": 7,
+   "seeing_arcsec": "2-2.5",
+   "transparency_best": 6
   },
   "errors": {
    "Open-Meteo": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
@@ -74,7 +74,7 @@
   }
  },
  "night": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "sunset": "17:25",
   "sunrise": "07:05",
   "dark_start": "18:20",
@@ -99,7 +99,7 @@
    "source": "Rochester",
    "ok": true,
    "error": "",
-   "fetched": 8504,
+   "fetched": 8642,
    "candidates": 1
   },
   {
@@ -140,13 +140,13 @@
    "is_new": false,
    "first_seen_by_pipeline": "2026-12-01T09:29+00:00",
    "visibility": {
-    "hours": 6.83,
+    "hours": 6.75,
     "start": "18:20",
-    "end": "01:10",
+    "end": "01:05",
     "max_alt": 82.2,
-    "max_alt_time": "19:55",
-    "moon_sep": 59.1,
-    "moon_illum": 0.3
+    "max_alt_time": "19:50",
+    "moon_sep": 60.0,
+    "moon_illum": 0.21
    },
    "moon_warning": false,
    "reports": [
@@ -218,6 +218,14 @@
  ],
  "atel_recent": [
   {
+   "title": "ATel 18176: LHAASO-WCDA detection of a bright TeV flare from the BL Lacertae object 1ES 2344+514",
+   "url": "https://www.astronomerstelegram.org/?read=18176",
+   "published": "2026-12-03T18:25:43+00:00",
+   "names": [],
+   "of_interest": true,
+   "summary": "The Water Cherenkov Detector Array (WCDA) of the Large High Altitude Air Shower Observatory (LHAASO) detected a bright TeV flare from the direction of the high-frequency-peaked BL Lacertae object (HBL) 1ES 2344+514(z = 0.044) on 2026 December 1-2 (MJD 61375-61377). ..."
+  },
+  {
    "title": "ATel 18175: NuSTAR detection of pulsations from the ultraluminous X-ray pulsar M82 X-2 on 2026 November 24-25",
    "url": "https://www.astronomerstelegram.org/?read=18175",
    "published": "2026-12-02T15:59:26+00:00",
@@ -270,14 +278,6 @@
    "names": [],
    "of_interest": false,
    "summary": "The Large Area Telescope (LAT), one of the two instruments on the Fermi Gamma-ray Space Telescope, has observed enhanced gamma-ray activity from a source positionally consistent with the BL Lac PMN J0533-7216, also known as 4FGL J0534.1-7218 (Abdollahi et al. ..."
-  },
-  {
-   "title": "ATel 18169: Polarization behavior of comet 10P/Tempel after the outburst in late October",
-   "url": "https://www.astronomerstelegram.org/?read=18169",
-   "published": "2026-11-26T09:03:00+00:00",
-   "names": [],
-   "of_interest": true,
-   "summary": "The comet 10P/Tempel is a well-known short-periodical Jupiter-family comet with an orbital period of 5.36 years that passed through its perihelion on August 2, 2026 (JPL Horizons Ephemeris). ..."
   }
  ],
  "sky_chart": null
