@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "pipeline_version": "0.1.0",
- "generated_utc": "2026-12-07 01:58",
+ "generated_utc": "2026-12-08 06:49",
  "site": {
   "name": "Tomball, TX",
   "lat": 30.0972,
@@ -20,370 +20,47 @@
  },
  "weather": {
   "verdict": "MAYBE",
-  "line": "MAYBE: no clear hour block; gusts 15 mph; gusts 18 mph; gusts 19 mph; 7Timer disagrees; seeing 2-2.5\", transparency 2/8 (7Timer, 1 = best)",
+  "line": "MAYBE: Open-Meteo unavailable; 7Timer says mostly cloudy",
   "window": "17:00-00:00",
   "clear_from": null,
   "clear_to": null,
-  "hours": [
-   {
-    "hour": "17:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 6.0,
-    "gust_mph": 15.4,
-    "temp_f": 66.7,
-    "dew_point_f": 43.5,
-    "clear": false,
-    "why_not": "gusts 15 mph"
-   },
-   {
-    "hour": "18:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 7.7,
-    "gust_mph": 18.6,
-    "temp_f": 62.4,
-    "dew_point_f": 47.9,
-    "clear": false,
-    "why_not": "gusts 19 mph"
-   },
-   {
-    "hour": "19:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 7.1,
-    "gust_mph": 18.1,
-    "temp_f": 60.6,
-    "dew_point_f": 49.1,
-    "clear": false,
-    "why_not": "gusts 18 mph"
-   },
-   {
-    "hour": "20:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 12.2,
-    "gust_mph": 23.9,
-    "temp_f": 59.5,
-    "dew_point_f": 48.5,
-    "clear": false,
-    "why_not": "gusts 24 mph"
-   },
-   {
-    "hour": "21:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 10.9,
-    "gust_mph": 20.1,
-    "temp_f": 57.7,
-    "dew_point_f": 47.6,
-    "clear": false,
-    "why_not": "gusts 20 mph"
-   },
-   {
-    "hour": "22:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 13.1,
-    "gust_mph": 30.9,
-    "temp_f": 55.8,
-    "dew_point_f": 46.5,
-    "clear": false,
-    "why_not": "gusts 31 mph"
-   },
-   {
-    "hour": "23:00",
-    "cloud_eff": 2.0,
-    "cloud_low": 2.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 11.1,
-    "gust_mph": 26.8,
-    "temp_f": 54.3,
-    "dew_point_f": 46.9,
-    "clear": false,
-    "why_not": "gusts 27 mph"
-   }
-  ],
-  "hours_night": [
-   {
-    "hour": "17:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 6.0,
-    "gust_mph": 15.4,
-    "temp_f": 66.7,
-    "dew_point_f": 43.5,
-    "clear": false,
-    "why_not": "gusts 15 mph",
-    "in_verdict": true
-   },
-   {
-    "hour": "18:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 7.7,
-    "gust_mph": 18.6,
-    "temp_f": 62.4,
-    "dew_point_f": 47.9,
-    "clear": false,
-    "why_not": "gusts 19 mph",
-    "in_verdict": true
-   },
-   {
-    "hour": "19:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 7.1,
-    "gust_mph": 18.1,
-    "temp_f": 60.6,
-    "dew_point_f": 49.1,
-    "clear": false,
-    "why_not": "gusts 18 mph",
-    "in_verdict": true
-   },
-   {
-    "hour": "20:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 12.2,
-    "gust_mph": 23.9,
-    "temp_f": 59.5,
-    "dew_point_f": 48.5,
-    "clear": false,
-    "why_not": "gusts 24 mph",
-    "in_verdict": true
-   },
-   {
-    "hour": "21:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 10.9,
-    "gust_mph": 20.1,
-    "temp_f": 57.7,
-    "dew_point_f": 47.6,
-    "clear": false,
-    "why_not": "gusts 20 mph",
-    "in_verdict": true
-   },
-   {
-    "hour": "22:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 13.1,
-    "gust_mph": 30.9,
-    "temp_f": 55.8,
-    "dew_point_f": 46.5,
-    "clear": false,
-    "why_not": "gusts 31 mph",
-    "in_verdict": true
-   },
-   {
-    "hour": "23:00",
-    "cloud_eff": 2.0,
-    "cloud_low": 2.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 11.1,
-    "gust_mph": 26.8,
-    "temp_f": 54.3,
-    "dew_point_f": 46.9,
-    "clear": false,
-    "why_not": "gusts 27 mph",
-    "in_verdict": true
-   },
-   {
-    "hour": "00:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 11.2,
-    "gust_mph": 31.5,
-    "temp_f": 53.1,
-    "dew_point_f": 46.1,
-    "clear": false,
-    "why_not": "gusts 32 mph",
-    "in_verdict": false
-   },
-   {
-    "hour": "01:00",
-    "cloud_eff": 0.0,
-    "cloud_low": 0.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 12.4,
-    "gust_mph": 31.3,
-    "temp_f": 51.1,
-    "dew_point_f": 44.2,
-    "clear": false,
-    "why_not": "gusts 31 mph",
-    "in_verdict": false
-   },
-   {
-    "hour": "02:00",
-    "cloud_eff": 3.0,
-    "cloud_low": 3.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 11.6,
-    "gust_mph": 29.8,
-    "temp_f": 50.2,
-    "dew_point_f": 44.0,
-    "clear": false,
-    "why_not": "gusts 30 mph",
-    "in_verdict": false
-   },
-   {
-    "hour": "03:00",
-    "cloud_eff": 5.0,
-    "cloud_low": 5.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 11.3,
-    "gust_mph": 28.6,
-    "temp_f": 49.1,
-    "dew_point_f": 43.2,
-    "clear": false,
-    "why_not": "gusts 29 mph",
-    "in_verdict": false
-   },
-   {
-    "hour": "04:00",
-    "cloud_eff": 11.0,
-    "cloud_low": 11.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 11.5,
-    "gust_mph": 29.1,
-    "temp_f": 48.4,
-    "dew_point_f": 42.9,
-    "clear": false,
-    "why_not": "gusts 29 mph",
-    "in_verdict": false
-   },
-   {
-    "hour": "05:00",
-    "cloud_eff": 14.0,
-    "cloud_low": 14.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 10.8,
-    "gust_mph": 27.5,
-    "temp_f": 48.0,
-    "dew_point_f": 42.7,
-    "clear": false,
-    "why_not": "gusts 28 mph",
-    "in_verdict": false
-   },
-   {
-    "hour": "06:00",
-    "cloud_eff": 20.0,
-    "cloud_low": 20.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 10.1,
-    "gust_mph": 26.4,
-    "temp_f": 47.6,
-    "dew_point_f": 42.4,
-    "clear": false,
-    "why_not": "gusts 26 mph",
-    "in_verdict": false
-   },
-   {
-    "hour": "07:00",
-    "cloud_eff": 35.0,
-    "cloud_low": 35.0,
-    "cloud_mid": 0.0,
-    "cloud_high": 0.0,
-    "rain_pct": 0.0,
-    "wind_mph": 9.2,
-    "gust_mph": 25.1,
-    "temp_f": 47.6,
-    "dew_point_f": 42.7,
-    "clear": false,
-    "why_not": "cloud 35%, gusts 25 mph",
-    "in_verdict": false
-   }
-  ],
+  "hours": [],
+  "hours_night": [],
   "seven_timer": {
    "points": [
     {
-     "time_utc": "2026-12-07 00:00",
-     "cloud_max_pct": 56,
+     "time_utc": "2026-12-09 00:00",
+     "cloud_max_pct": 100,
      "seeing": 8,
      "transparency": 2,
      "prec_type": "none",
      "clear": false
     },
     {
-     "time_utc": "2026-12-07 03:00",
-     "cloud_max_pct": 6,
-     "seeing": 7,
-     "transparency": 2,
-     "prec_type": "none",
-     "clear": true
-    },
-    {
-     "time_utc": "2026-12-07 06:00",
-     "cloud_max_pct": 6,
-     "seeing": 7,
+     "time_utc": "2026-12-09 03:00",
+     "cloud_max_pct": 100,
+     "seeing": 8,
      "transparency": 3,
      "prec_type": "none",
-     "clear": true
+     "clear": false
+    },
+    {
+     "time_utc": "2026-12-09 06:00",
+     "cloud_max_pct": 100,
+     "seeing": 8,
+     "transparency": 3,
+     "prec_type": "none",
+     "clear": false
     }
    ],
-   "mostly_clear": true,
-   "seeing_best": 7,
-   "seeing_arcsec": "2-2.5",
+   "mostly_clear": false,
+   "seeing_best": 8,
+   "seeing_arcsec": ">2.5",
    "transparency_best": 2
   },
-  "errors": {},
+  "errors": {
+   "Open-Meteo": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
+  },
   "clear_outside_url": "https://clearoutside.com/forecast/30.10/-95.62",
   "thresholds": {
    "enabled": true,
@@ -397,11 +74,11 @@
   }
  },
  "night": {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "sunset": "17:25",
   "sunrise": "07:10",
   "dark_start": "18:20",
-  "dark_end": "06:05"
+  "dark_end": "06:10"
  },
  "source_status": [
   {
@@ -409,7 +86,7 @@
    "ok": true,
    "error": "",
    "fetched": 2707,
-   "candidates": 8
+   "candidates": 7
   },
   {
    "source": "ASAS-SN",
@@ -422,8 +99,8 @@
    "source": "Rochester",
    "ok": true,
    "error": "",
-   "fetched": 8855,
-   "candidates": 1
+   "fetched": 9209,
+   "candidates": 0
   },
   {
    "source": "Mukai novae",
@@ -437,7 +114,7 @@
    "ok": true,
    "error": "",
    "fetched": 10,
-   "candidates": 2
+   "candidates": 1
   }
  ],
  "targets": [],
@@ -447,8 +124,7 @@
    "name": "TCP J00191270+2207325",
    "names": [
     "TCP J00191270+2207325",
-    "ASASSN-26gg",
-    "TCP J03500058+7247467"
+    "ASASSN-26gg"
    ],
    "obj_type": "CV outburst",
    "ra": 4.802646,
@@ -464,13 +140,13 @@
    "is_new": false,
    "first_seen_by_pipeline": "2026-12-01T09:29+00:00",
    "visibility": {
-    "hours": 6.58,
+    "hours": 6.42,
     "start": "18:20",
-    "end": "00:55",
+    "end": "00:45",
     "max_alt": 82.2,
-    "max_alt_time": "19:40",
-    "moon_sep": 62.8,
-    "moon_illum": 0.04
+    "max_alt_time": "19:30",
+    "moon_sep": 64.7,
+    "moon_illum": 0.0
    },
    "moon_warning": false,
    "reports": [
@@ -489,10 +165,7 @@
       "band_letter": "U",
       "columns": "And       9 0",
       "followup_summary": "r-Planet Satellites Links CBAT IAU Commission 6 Cometary Science Center Minor Planet Center Origins/Harvard EPS/Harvard CBAT \"Transient Object Followup Reports\" TCP J00191270+2207325 TCP J00191270+2207325 2026 11 30.4651* 00 19 12.70 +22 07 32.5 11.5 U And 9 0 2026 11 30.4651 Discovered by Tadashi Kojima, Tsumagoi,Gunma-ken, Japan, on three frames(8_s exp) under limiting mag.= 14.5 taken by Canon EOS 6D digital camera + 200mm f/2.8 lens. Nothing is visible at this location taken on 2026 Nov 29.449UT under limiting mag.=14.3 with same instrument. Probably an outburst SDSSJ001912.58+220733.0. 2026 12 01.3972 Follow-up photometry results were mag B=12.12, V=11.97, I=11.82. position end figures 12s.53, 32\".6 using 0.30-m f/4.0 reflector + CMOS. observed by K. Yoshimoto, Yamaguchi, Japan (P87).",
-      "spectroscopically_confirmed": false,
-      "atel_links": [
-       "https://www.astronomerstelegram.org/?read=18174"
-      ]
+      "spectroscopically_confirmed": false
      }
     },
     {
@@ -513,29 +186,10 @@
       "atel_url": "",
       "spectroscopically_confirmed": false
      }
-    },
-    {
-     "name": "ATel 18174: Spectroscopic and photometric confirmation of TCP J00191270+2207325 ",
-     "ra": 4.8029166666666665,
-     "dec": 22.125694444444445,
-     "source": "ATel",
-     "url": "https://www.astronomerstelegram.org/?read=18174",
-     "mag": null,
-     "band": "",
-     "mag_kind": "",
-     "disc_date": "2026-12-01T17:59:55+00:00",
-     "obj_type": "ATel report",
-     "extra": {
-      "names": [
-       "TCP J00191270+2207325",
-       "TCP J03500058+7247467"
-      ],
-      "title": "ATel 18174: Spectroscopic and photometric confirmation of TCP J00191270+2207325 = SDSS J001912.58+220733.0 and TCP J03500058+7247467 = WISEA J035000.52+724746.6 as hydrogen-rich WZ Sge-type dwarf novae"
-     }
     }
    ],
    "spectroscopically_confirmed": false,
-   "has_atel": true,
+   "has_atel": false,
    "confirmed_nova": false,
    "aras_url": ""
   }
@@ -549,17 +203,25 @@
    "hours": 0.0,
    "max_alt": null,
    "reason": "under 1.0 h above 20 deg; fainter than V 12.0"
-  },
-  {
-   "name": "SN 2026ahvu",
-   "mag": 11.9,
-   "band": "",
-   "hours": 0.0,
-   "max_alt": null,
-   "reason": "under 1.0 h above 20 deg"
   }
  ],
  "atel_recent": [
+  {
+   "title": "ATel 18185: Addendum to ATel #18184 on EP J0022.3-1317",
+   "url": "https://www.astronomerstelegram.org/?read=18185",
+   "published": "2026-12-08T06:49:27+00:00",
+   "names": [],
+   "of_interest": false,
+   "summary": "In this addendum to ATEL #18184, we supply the omitted measurement uncertainties and report additional spectral fits for EP J0022.3-1317. The 90% confidence radii for the reported WXT and FXT-B positions are 3 arcmin and 10 arcsec, respectively. ..."
+  },
+  {
+   "title": "ATel 18184: EP J0022.3-1317: Einstein Probe detection of an X-ray transient",
+   "url": "https://www.astronomerstelegram.org/?read=18184",
+   "published": "2026-12-08T02:35:07+00:00",
+   "names": [],
+   "of_interest": false,
+   "summary": "Einstein Probe (EP) detected an X-ray source, designated EP J0022.3-1317, during on-ground analysis of stacked Wide-field X-ray Telescope (WXT) data. The source was initially located at R.A. ..."
+  },
   {
    "title": "ATel 18183: AT 2026wjw = PNV J00430615+4122082 = Vend87 is Likely Not a Nova in M31",
    "url": "https://www.astronomerstelegram.org/?read=18183",
@@ -626,25 +288,6 @@
    "names": [],
    "of_interest": true,
    "summary": "The Water Cherenkov Detector Array (WCDA) of the Large High Altitude Air Shower Observatory (LHAASO) detected a bright TeV flare from the direction of the high-frequency-peaked BL Lacertae object (HBL) 1ES 2344+514(z = 0.044) on 2026 December 1-2 (MJD 61375-61377). ..."
-  },
-  {
-   "title": "ATel 18175: NuSTAR detection of pulsations from the ultraluminous X-ray pulsar M82 X-2 on 2026 November 24-25",
-   "url": "https://www.astronomerstelegram.org/?read=18175",
-   "published": "2026-12-02T15:59:26+00:00",
-   "names": [],
-   "of_interest": false,
-   "summary": "We report on a NuSTAR observation of the galaxy M82 (ObsID 31302001002), carried out between 2026-11-24T22:11 and 2026-11-25T11:26 UTC (47.7 ks elapsed, about 30.6 ks of livetime per module), as part of the Chandra-NuSTAR-EVN program 28400064 by Brightman et al. ..."
-  },
-  {
-   "title": "ATel 18174: Spectroscopic and photometric confirmation of TCP J00191270+2207325 = SDSS J001912.58+220733.0 and TCP J03500058+7247467 = WISEA J035000.52+724746.6 as hydrogen-rich WZ Sge-type dwarf novae",
-   "url": "https://www.astronomerstelegram.org/?read=18174",
-   "published": "2026-12-01T17:59:55+00:00",
-   "names": [
-    "TCP J00191270+2207325",
-    "TCP J03500058+7247467"
-   ],
-   "of_interest": true,
-   "summary": "We report on optical spectral features seen in the transient TCP J00191270+2207325 on 2026-11-30.629 UT and TCP J03500058+7247467 on 2026-12-1.656 UT obtained by using a fiber-fed integral field spectrograph (KOOLS-IFU; Matsubayashi et al. ..."
   }
  ],
  "sky_chart": null
